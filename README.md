@@ -1,2 +1,2 @@
 # whatsapp-ban-bot
-WhatsApp Ban Bot - Python automation tool for testing and banning WhatsApp numbers
+WhatsApp Ban Bot - Python demo tool environment 
